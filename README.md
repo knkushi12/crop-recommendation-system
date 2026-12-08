@@ -1,35 +1,41 @@
-# crop-recommendation-system
-Machine learning project for crop recommendation
 # Crop Recommendation System
 
-## 1. Introduction
-This project uses Machine Learning to recommend suitable crops
-based on soil nutrients and environmental conditions.
+## Introduction
+A machine learning project that recommends suitable
+crops based on soil nutrients and environmental conditions.
 
-## 2. Objective
-The objective is to develop a system that suggests suitable
-crops using soil and climate-related measurements.
+## Objective
+To identify suitable crops using soil and climate data.
 
-## 3. Dataset
-The project uses the Crop Recommendation Dataset from Kaggle.
+## Dataset
+Crop Recommendation Dataset from Kaggle.
 
-Dataset link:
-https://www.kaggle.com/datasets/atharvaingle/crop-recommendation-dataset
+## Technologies
+- Python
+- Pandas
+- NumPy
+- Scikit-learn
+- Streamlit
 
-## 5. Project Workflow
-1. Dataset collection
+## Methodology
+1. Data collection
 2. Data preprocessing
 3. Exploratory data analysis
 4. Model training
 5. Model comparison
-6. Model evaluation
-7. Crop recommendation interface
+6. Evaluation
+7. Prediction interface
 
-## 6. Results
-Results and model evaluation will be added after
-completing the experiments.
+## How to Run
+pip install -r requirements.txt
+python train_model.py
+streamlit run app.py
 
-## 7. Conclusion
-This project aims to demonstrate how Machine Learning
-can assist in selecting suitable crops based on
-agricultural conditions.
+## Results
+Add actual evaluation results here.
+
+## Limitations and Future Scope
+Add limitations and possible improvements here.
+
+## References
+Add dataset and library references here.
