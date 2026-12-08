@@ -16,14 +16,6 @@ The project uses the Crop Recommendation Dataset from Kaggle.
 Dataset link:
 https://www.kaggle.com/datasets/atharvaingle/crop-recommendation-dataset
 
-## 4. Technologies Used
-- Python
-- Pandas
-- NumPy
-- Scikit-learn
-- Streamlit
-- Matplotlib
-
 ## 5. Project Workflow
 1. Dataset collection
 2. Data preprocessing
